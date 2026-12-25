@@ -1,0 +1,4 @@
+interface:
+  display_name: "Roblox Onboarding"
+  short_description: "Guide players from the first click to a race reward"
+  default_prompt: "Use $roblox-onboarding to build and test a guided first race in Roblox Studio."

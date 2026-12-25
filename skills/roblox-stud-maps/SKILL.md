@@ -14,6 +14,10 @@ Build an editable world in the requested place. Keep the player's speed, route a
 3. For a [six-plot hub](assets/hub.jpg), try plot centres at X ±38 and Z −56, 0, 56. Make each lot 40 by 44 with clipped corners, a thin charcoal edge, a vivid accent stripe and a stencilled number. Preserve clear exits. Put each lot's unique prop on the rear strip. For bikes try a repair bench, pump, prize podium, drink stand, bike display and helmets. Use two visible terraces at +9 and +19 with a gap along the route. Put spectator stands or lights on the lower shelf and vary the upper skyline.
 4. Split large work into named models by zone, with separate road, decor, wildlife and gates. Assemble batches off-tree, parent each batch and yield. Keep static construction out of gameplay scripts. Anchor solids. Set all six surfaces of each plastic Part to Studs. Prefer colour and silhouette over dense micro-detail.
 
+## Pace the course
+
+For an uphill simulator, [estimate training time per gate](references/progression.md) before extending the world. Place the training target inside the assigned plot with a clear exit toward the route. Verify world markers from a moving camera at the actual approach speed.
+
 ## Art direction
 
 Open the relevant images before dressing the zone. Use a dominant ground colour, a darker vertical face and a bright edge or landmark. Alternate a pair of nearby grass or sand colours on large tiles. Break long cliff rims with irregular short turf overhangs. Vary scale, rotation and grouping. Leave clearings and a readable horizon between clusters.

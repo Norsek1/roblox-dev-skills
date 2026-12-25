@@ -1,9 +1,10 @@
 # Roblox Dev Skills
 
-Three Codex skills for building playable Roblox worlds, character animations and menus.
+Four Codex skills for building playable Roblox worlds, character animations and menus.
 
 | Skill | What it helps build |
 | --- | --- |
+| [roblox-onboarding](skills/roblox-onboarding/SKILL.md) | [Обучение игрока на русском](skills/roblox-onboarding/references/first-race.ru.md) · shop spotlights, route arrows, training, race HUD and rewards. |
 | [stud-ui-clean-roblox](skills/stud-ui-clean-roblox/SKILL.md) | Stud menus and HUD buttons, [shop example](skills/stud-ui-clean-roblox/examples/01_ShopWindow.luau), motion, icons and screenshot references. |
 | [roblox-stud-maps](skills/roblox-stud-maps/SKILL.md) | Editable stud maps, riding routes, terraced bases and themed scenery. Includes [a ramp helper](skills/roblox-stud-maps/references/road.luau) and eight screenshots. |
 | [roblox-cutscenes](skills/roblox-cutscenes/SKILL.md) | Blender R15 poses, vehicle motion, expressions, camera cuts, skip controls and in-engine checks. Includes a [contact checker](skills/roblox-cutscenes/references/contacts.py). |
@@ -14,11 +15,17 @@ Three Codex skills for building playable Roblox worlds, character animations and
 
 With the Codex skill installer, ask for any combination of folders from this repository.
 
-> Install skills/roblox-stud-maps, skills/roblox-cutscenes and skills/stud-ui-clean-roblox from https://github.com/Norsek1/roblox-dev-skills
+> Install skills/roblox-onboarding, skills/roblox-stud-maps, skills/roblox-cutscenes and skills/stud-ui-clean-roblox from https://github.com/Norsek1/roblox-dev-skills
 
 For manual installation, copy each desired folder under `skills/` into `~/.codex/skills/` and start a fresh session. If you installed the original single-skill repository by cloning it directly into the skills directory, move the checkout outside that directory before pulling the new layout.
 
 ## Try it
+
+> Используй $roblox-onboarding для обучения от покупки велосипеда до первой награды. Покажи путь к своей базе, затем к старту.
+
+[Plan training time and energy per biome](skills/roblox-stud-maps/references/progression.md)
+
+![First race](skills/roblox-onboarding/assets/start.jpg)
 
 > Используй $stud-ui-clean-roblox для магазина велосипедов с синей шапкой Studs, карточками моделей и отдельным окном покупки справа.
 
