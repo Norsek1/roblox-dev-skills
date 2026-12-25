@@ -1,31 +1,28 @@
-# Roblox Stud Maps
+# Roblox Dev Skills
 
-A Codex skill for building editable, classic stud worlds in Roblox Studio. Includes a Luau ramp helper and eight in-engine views of Bike Valley.
+Two Codex skills for building playable Roblox worlds and animating characters in them.
 
-![Six rider bays](assets/hub.jpg)
+| Skill | What it helps build |
+| --- | --- |
+| [roblox-stud-maps](skills/roblox-stud-maps/SKILL.md) | Editable stud maps, riding routes, terraced bases and themed scenery. Includes [a ramp helper](skills/roblox-stud-maps/references/road.luau) and eight screenshots. |
+| [roblox-cutscenes](skills/roblox-cutscenes/SKILL.md) | Blender R15 poses, vehicle motion, expressions, camera cuts, skip controls and in-engine checks. Includes a [contact checker](skills/roblox-cutscenes/references/contacts.py). |
 
-![Finish in orbit](assets/orbit.jpg)
+![Bike Valley](skills/roblox-stud-maps/assets/hub.jpg)
 
 ## Install
 
-Clone this repository into your Codex skills directory and start a new chat with Roblox Studio MCP connected.
+With the Codex skill installer, ask for either or both folders from this repository.
 
-```sh
-git clone https://github.com/Norsek1/roblox-stud-maps.git ~/.codex/skills/roblox-stud-maps
-```
+> Install skills/roblox-stud-maps and skills/roblox-cutscenes from https://github.com/Norsek1/roblox-dev-skills
 
-> Use $roblox-stud-maps to create an uphill cycling map with six open bases and three biomes. Check the road seams in Studio.
+For manual installation, copy each desired folder under `skills/` into `~/.codex/skills/` and start a fresh session. If you installed the original single-skill repository by cloning it directly into the skills directory, move the checkout outside that directory before pulling the new layout.
 
-> Используй $roblox-stud-maps для карты с двумя ярусами вокруг баз, пологим подъёмом через лес и пустыню и прыгающими животными у обочины.
+## Try it
 
-[Building guide](SKILL.md) · [Road helper](references/road.luau)
+> Use $roblox-stud-maps to build an uphill cycling course. Keep six starting bays open and make each biome readable at speed.
 
-| Forest | Jungle |
-| --- | --- |
-| ![Forest](assets/forest.jpg) | ![Vines](assets/jungle.jpg) |
-| Desert | Lava |
-| ![Canyon](assets/desert.jpg) | ![Causeway](assets/lava.jpg) |
+> Используй $roblox-cutscenes для сцены в Blender и Roblox Studio. Гонщик теряет колесо, спрыгивает вправо и остаётся стоять. Покажи обгон с низкой камеры и добавь пропуск.
 
-![Kangaroo jump](assets/jump.jpg)
+![Forest](skills/roblox-stud-maps/assets/forest.jpg)
+![Orbit](skills/roblox-stud-maps/assets/orbit.jpg)
 
-![Bike on the film set](assets/bike.jpg)
