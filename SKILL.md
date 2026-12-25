@@ -11,7 +11,7 @@ Build an editable world in the requested place. Keep the player's speed, route a
 
 1. Identify the intended Studio session, its edit/play state, existing spawn, grouped models and terrain heights. Use the current Roblox MCP skill list and best practices. Preserve unrelated work and the user's running test. For an extension, read the existing final road transform and width before placing anything.
 2. Block out the route, then build outward. A convenient coordinate convention is X lateral, Y height, negative Z forward. Use the helper in [references/road.luau](references/road.luau) for a continuous road. A 21 stud wide road, 44 stud grassy corridor and rise of 19 over 72 work well for a gentle first hill. Increase difficulty by varying one thing at a time. Keep the riding surface solid and stripes, curbs, painted arrows and trim non-collidable.
-3. For a six-plot hub, try plot centres at X ±38 and Z −56, 0, 56. Make each lot 40 by 44 with clipped corners, a thin charcoal edge, a vivid accent stripe and a stencilled number. Preserve clear exits. Put each lot's unique prop on the rear strip. For bikes try a repair bench, pump, prize podium, drink stand, bike display and helmets. Use two visible terraces at +9 and +19 with a gap along the route. Put spectator stands or lights on the lower shelf and vary the upper skyline.
+3. For a [six-plot hub](assets/hub.jpg), try plot centres at X ±38 and Z −56, 0, 56. Make each lot 40 by 44 with clipped corners, a thin charcoal edge, a vivid accent stripe and a stencilled number. Preserve clear exits. Put each lot's unique prop on the rear strip. For bikes try a repair bench, pump, prize podium, drink stand, bike display and helmets. Use two visible terraces at +9 and +19 with a gap along the route. Put spectator stands or lights on the lower shelf and vary the upper skyline.
 4. Split large work into named models by zone, with separate road, decor, wildlife and gates. Assemble batches off-tree, parent each batch and yield. Keep static construction out of gameplay scripts. Anchor solids. Set all six surfaces of each plastic Part to Studs. Prefer colour and silhouette over dense micro-detail.
 
 ## Art direction
@@ -30,6 +30,10 @@ Open the relevant images before dressing the zone. Use a dominant ground colour,
 When Blender is requested, use the user's preferred bridge. For live iteration, switch the visible Blender window to the working scene and frame the models. Keep unrelated objects intact. Build named cuboid components with a consistent ground pivot and separate moving limbs. For Blender Z-up to Studio Y-up use (x,z,−y) and conjugate each rotation by that basis change. Rebuild boxes as editable Parts when that preserves the shape. Verify one asymmetric detail, size and colours.
 
 For roadside creatures choose a bounded patch clear of props. Pick a new target by drawing a heading and hop length, rejecting points outside the patch. Keep the whole patch on one side. Minimum absolute X must exceed half the road width plus maximum rotated reach plus a safety margin. Interpolate across the hop with height 4hu(1−u), crouch before takeoff, then settle. Turn toward the new bearing using the shortest angular difference. Give swinging animals discrete vine anchors with reachable neighbours. For client-only motion cache rest transforms, handle streamed models and skip distant actors.
+
+## Optional cinematic stage
+
+For a [cycling close-up](assets/bike.jpg), reuse the wheelbase, road markings and foliage palette. Isolate the stage from the playable route. Budget for streaming and camera travel. Put the wheel pivots at the axles so rim rotation matches distance divided by radius. Test that cancellation and normal playback both restore the camera, release controls and remove stand-ins.
 
 ## Finish in Studio
 

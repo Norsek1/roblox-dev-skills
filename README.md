@@ -1,6 +1,8 @@
 # Roblox Stud Maps
 
-A Codex skill for building editable, classic stud worlds in Roblox Studio. Includes a Luau ramp helper and six in-engine views of Bike Valley.
+A Codex skill for building editable, classic stud worlds in Roblox Studio. Includes a Luau ramp helper and eight in-engine views of Bike Valley.
+
+![Six rider bays](assets/hub.jpg)
 
 ![Finish in orbit](assets/orbit.jpg)
 
@@ -25,3 +27,5 @@ git clone https://github.com/Norsek1/roblox-stud-maps.git ~/.codex/skills/roblox
 | ![Canyon](assets/desert.jpg) | ![Causeway](assets/lava.jpg) |
 
 ![Kangaroo jump](assets/jump.jpg)
+
+![Bike on the film set](assets/bike.jpg)
